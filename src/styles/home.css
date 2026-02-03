@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.functions-section {
+  padding: 30px 20px;
+  max-width: 100%;
+  margin: auto;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #090909;
+}
+
+.functions-section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 25px;
+  color: #0d88d4;
+}
+
+.functions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.function-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  text-decoration: none;
+  color: #333;
+}
+
+.function-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  color: #0066cc;
+}
+
+.function-card h3 {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.function-card p {
+  font-size: 10px;
+  color: #666;
+}
+

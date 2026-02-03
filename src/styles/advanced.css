@@ -1,0 +1,56 @@
+h1 {
+color: #00e5ff;  margin-bottom: 10px;
+}
+.advancedstatistics-label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+}
+.advancedstatistics-input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.advancedstatistics-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.advancedstatistics-btn:hover {
+  background: #0056b3;
+}
+.advancedstatistics-results {
+  margin-top: 25px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+}
+.result-item {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  color: #222;
+}
+.result-item span {
+  font-weight: bold;
+  color: #007bff;
+}
+.zscore-list {
+  max-height: 150px;
+  overflow-y: auto;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+

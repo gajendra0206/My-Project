@@ -1,0 +1,42 @@
+html,
+body {
+  background-color: black;
+}
+.header-about {
+  background: #0057b7;
+  color: white;
+  padding: 20px 10px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+.header-about h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+.main-about {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: rgb(246, 245, 245);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.about-section {
+  margin-bottom: 30px;
+}
+h2 {
+  color: #0057b7;
+  margin-bottom: 10px;
+}
+p {
+  line-height: 1.6;
+  font-size: 0.8rem;
+  color: rgb(5, 5, 6);
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 20px;
+    padding: 15px;
+  }
+}

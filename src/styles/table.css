@@ -1,0 +1,55 @@
+.table-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.table-label {
+  display: block;
+  margin: 15px 0 5px;
+  color: #555;
+}
+
+.table-input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.table-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.tablebtn:hover {
+  background-color: #0056b3;
+}
+
+.table-output {
+  margin-top: 25px;
+}
+
+.table-output p {
+  font-size: 18px;
+  margin: 5px 0;
+  color: #333;
+}
+

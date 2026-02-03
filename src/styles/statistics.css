@@ -1,0 +1,30 @@
+.statistics h1 {
+  color: #00e5ff;
+  font-size: large;
+  margin-top: 2%;
+}
+.statistics p {
+  color: #00e5ff;
+  font-size: smaller;
+  margin-top: 2%;
+}
+.statistics-input {
+  padding: 8px;
+  margin: 5px;
+  font-size: 1em;
+}
+.statistics-result {
+  font-weight: bold;
+  color: darkblue;
+  margin-top: 10px;
+}
+.statistics-results {
+  background: rgb(254, 252, 252);
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+.statistics-results h2 {
+  color: black;
+}

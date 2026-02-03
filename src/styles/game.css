@@ -1,0 +1,40 @@
+
+
+.games-container {
+  background: rgb(130, 128, 128);
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+}
+.games-container p{
+  color: black;
+}
+.games-container h1 {
+  margin-bottom: 20px;
+  color: black;
+}
+
+.games-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.games-link {
+  display: block;
+  background-color: #007BFF;
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.games-link:hover {
+  background-color: #0056b3;
+}
+

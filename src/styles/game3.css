@@ -1,0 +1,87 @@
+.mathgame-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.back-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 8px 12px;
+  background: #f1c40f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.score, .attempts, .timer {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.question {
+  font-size: 1.5rem;
+  margin: 20px 0;
+}
+
+.game-input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 60%;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 15px;
+}
+
+.submit-btn, .restart-btn {
+  padding: 10px 20px;
+  margin: 10px 0;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.submit-btn:hover, .restart-btn:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+.feedback {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+ol {
+  margin-top: 10px;
+  padding-left: 20px;
+  text-align: left;
+}
+
+@media (max-width: 500px) {
+  .mathgame-container {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .game-input {
+    width: 80%;
+  }
+}

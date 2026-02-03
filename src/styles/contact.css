@@ -1,0 +1,92 @@
+.header-contacts {
+  background: #0755f1;
+  color: #131212;
+  padding: 30px;
+  text-align: center;
+}
+
+.header-contacts h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: white;
+}
+
+main {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #0057b7;
+  margin-bottom: 20px;
+}
+
+.contact-label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.contact-input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.contact-btn {
+  margin-top: 20px;
+  background-color: #0057b7;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  background-color: #004099;
+}
+
+.message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: green;
+}
+
+.social-links {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.social-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: #0057b7;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #003e8a;
+}
+
+.social-links i {
+  margin-right: 5px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 20px;
+    padding: 20px;
+  }
+}
+
